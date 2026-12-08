@@ -135,15 +135,19 @@ Example MCP client configuration (`claude_desktop_config.json` / `.cursor/mcp.js
 
 ---
 
-## DevPulse Labs Ecosystem & Production Starter Kit
-
-- **More Zero-PII Apify Actors & Hosted MCP Servers:** Browse the full **DevPulse Labs** catalog at [https://apify.com/devpulse_labs](https://apify.com/devpulse_labs).
-- **Ship Production MCP Servers Faster:** Grab the [**MCP Production Starter Kit ($29/$49)**](https://havsoul.gumroad.com/l/mcp-production-starter-kit) — 5 battle-tested Python & TypeScript MCP server templates (`stdio` + Streamable HTTP) with SSRF DNS/redirect defense, token-bucket rate limiting, prompt-injection sanitization, and micro-USD budget circuit breakers.
-
----
-
 ## Running Tests
 
 ```bash
 python3 -B -m unittest discover -s tests -p "test_*.py" -v
 ```
+
+---
+
+## Hosted Cloud MCP & Companion DevPulse Labs Tools
+
+- **Local Zero-Dependency Stdio MCP (Available Now):** Run immediately with Python 3.9+ stdlib (`python3 -B -m src.main --mcp`) — no API keys or Apify account required.
+- **Apify Store & Hosted MCP Rollout:** Published under [DevPulse Labs (`devpulse_labs`)](https://apify.com/devpulse_labs); once the Store listing completes rollout, the hosted MCP endpoint activates at [`https://mcp.apify.com/?actors=devpulse_labs/clinical-trials-biotech-radar-mcp`](https://mcp.apify.com/?actors=devpulse_labs/clinical-trials-biotech-radar-mcp).
+- **Build Your Own Hardened MCP Servers:** [**MCP Server & AI Agent Guardrail Production Starter Kit (`$29` Starter / `$49` Pro)**](https://havsoul.gumroad.com/l/mcp-production-starter-kit) — 5 Python stdlib & TypeScript ESM `stdio` + Streamable HTTP templates with SSRF DNS-pinning, token-bucket rate limiting, prompt-injection quarantine, and micro-USD budget circuit breakers.
+- **Clip Web Tables & Technical Docs Offline:** [**Web Table & Docs Clipper Pro (`$19` Personal / `$49` Team)**](https://havsoul.gumroad.com/l/web-table-docs-clipper-pro) — 100% client-side Chrome extension (`connect-src 'none'`) exporting HTML tables (`colspan`/`rowspan`) & docs to GFM Markdown, deduplicated JSON, and Excel-safe UTF-8 CSV.
+- **Audit Websites for AI Search (GEO/SEO):** [**AI Search GEO/SEO Agency Delivery Kit (`$29` Solo / `$59` Agency)**](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit) + free browser [**DevPulse GEO Tools (`llms.txt`, 14 AI Bots `robots.txt` & JSON-LD)**](https://allengoldon.github.io/llms-txt-geo-tools/).
+- **Full Ecosystem Hub:** Explore all 11 MCP servers, 5 Gumroad packs, and 6 zero-upload browser tools at [github.com/allengoldon](https://github.com/allengoldon).
