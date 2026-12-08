@@ -1,0 +1,22 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "ClinicalTrials.gov v2 & OpenFDA Biotech Intelligence Output",
+  "type": "object",
+  "properties": {
+    "summary": {
+      "type": "string",
+      "title": "Run Summary (JSON)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "brief": {
+      "type": "string",
+      "title": "Clinical Trials Intelligence Brief (Markdown)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/CLINICAL_TRIALS_BRIEF.md"
+    },
+    "trials": {
+      "type": "string",
+      "title": "Scored Clinical Trials Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

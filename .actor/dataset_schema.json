@@ -1,0 +1,98 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Prioritized Clinical Trials & Biotech Catalysts",
+      "transformation": {
+        "fields": [
+          "commercial_urgency_score",
+          "competitive_density_score",
+          "commercial_priority_tier",
+          "nct_id",
+          "brief_title",
+          "phases",
+          "overall_status",
+          "lead_sponsor_name",
+          "lead_sponsor_class",
+          "enrollment_count",
+          "primary_completion_date",
+          "days_to_primary_completion",
+          "milestone_stage",
+          "fda_approved_match",
+          "last_update_post_date",
+          "trial_url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "commercial_urgency_score": {
+            "label": "Urgency",
+            "format": "number"
+          },
+          "competitive_density_score": {
+            "label": "Competition",
+            "format": "number"
+          },
+          "commercial_priority_tier": {
+            "label": "Priority Tier",
+            "format": "text"
+          },
+          "nct_id": {
+            "label": "NCT ID",
+            "format": "text"
+          },
+          "brief_title": {
+            "label": "Study Title",
+            "format": "text"
+          },
+          "phases": {
+            "label": "Phase(s)",
+            "format": "array"
+          },
+          "overall_status": {
+            "label": "Status",
+            "format": "text"
+          },
+          "lead_sponsor_name": {
+            "label": "Lead Sponsor",
+            "format": "text"
+          },
+          "lead_sponsor_class": {
+            "label": "Sponsor Class",
+            "format": "text"
+          },
+          "enrollment_count": {
+            "label": "Enrollment",
+            "format": "number"
+          },
+          "primary_completion_date": {
+            "label": "Primary Readout",
+            "format": "text"
+          },
+          "days_to_primary_completion": {
+            "label": "Days to Readout",
+            "format": "number"
+          },
+          "milestone_stage": {
+            "label": "Milestone Stage",
+            "format": "text"
+          },
+          "fda_approved_match": {
+            "label": "FDA Approved Match",
+            "format": "boolean"
+          },
+          "last_update_post_date": {
+            "label": "Last Updated",
+            "format": "text"
+          },
+          "trial_url": {
+            "label": "ClinicalTrials.gov",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

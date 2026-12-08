@@ -1,0 +1,185 @@
+{
+  "title": "ClinicalTrials.gov v2 & OpenFDA Biotech Radar Input",
+  "description": "Search official ClinicalTrials.gov v2 studies and OpenFDA Drugs@FDA approvals by disease condition, drug/target intervention, clinical phase, recruitment status, sponsor type, and recent update window.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "condition": {
+      "title": "Disease / Condition",
+      "type": "string",
+      "description": "Primary disease or therapeutic indication query (for example: non-small cell lung cancer, obesity, Alzheimer disease, atopic dermatitis).",
+      "editor": "textfield",
+      "default": "",
+      "prefill": "non-small cell lung cancer"
+    },
+    "conditions": {
+      "title": "Additional Conditions",
+      "type": "array",
+      "description": "Optional list of disease/indication filters combined with the primary condition.",
+      "editor": "stringList",
+      "default": [],
+      "prefill": []
+    },
+    "intervention": {
+      "title": "Target / Drug / Intervention",
+      "type": "string",
+      "description": "Drug, biologic, gene therapy, or molecular target name (for example: pembrolizumab, semaglutide, KRAS, GLP-1).",
+      "editor": "textfield",
+      "default": "",
+      "prefill": "pembrolizumab"
+    },
+    "interventions": {
+      "title": "Additional Interventions / Targets",
+      "type": "array",
+      "description": "Optional list of drug or target names to include alongside the primary intervention.",
+      "editor": "stringList",
+      "default": [],
+      "prefill": []
+    },
+    "query": {
+      "title": "General Keyword Query",
+      "type": "string",
+      "description": "Optional free-text search term across study titles, endpoints, mechanisms, and NCT IDs.",
+      "editor": "textfield",
+      "default": "",
+      "prefill": ""
+    },
+    "nctIds": {
+      "title": "Specific NCT IDs",
+      "type": "array",
+      "description": "Optional list of exact ClinicalTrials.gov NCT identifiers to inspect directly (for example: NCT04850235).",
+      "editor": "stringList",
+      "default": [],
+      "prefill": []
+    },
+    "phases": {
+      "title": "Clinical Phases",
+      "type": "array",
+      "description": "Clinical trial phases to include: EARLY_PHASE1, PHASE1, PHASE2, PHASE3, PHASE4. Leave empty to include all phases.",
+      "editor": "stringList",
+      "default": [],
+      "prefill": [
+        "PHASE2",
+        "PHASE3"
+      ]
+    },
+    "statuses": {
+      "title": "Recruitment Statuses",
+      "type": "array",
+      "description": "ClinicalTrials.gov overall recruitment statuses (for example: RECRUITING, ACTIVE_NOT_RECRUITING, NOT_YET_RECRUITING, COMPLETED).",
+      "editor": "stringList",
+      "default": [
+        "RECRUITING",
+        "ACTIVE_NOT_RECRUITING"
+      ],
+      "prefill": [
+        "RECRUITING",
+        "ACTIVE_NOT_RECRUITING"
+      ]
+    },
+    "sponsorClasses": {
+      "title": "Sponsor Classes",
+      "type": "array",
+      "description": "Lead sponsor organization classes: INDUSTRY, NIH, FED, NETWORK, OTHER, OTHER_GOV. Leave empty to include all sponsor classes.",
+      "editor": "stringList",
+      "default": [],
+      "prefill": [
+        "INDUSTRY",
+        "NIH"
+      ]
+    },
+    "sponsors": {
+      "title": "Sponsor Organization Filter",
+      "type": "array",
+      "description": "Optional sponsor organization names to match (case-insensitive substring match, for example: Eli Lilly, Merck, Roche, Pfizer).",
+      "editor": "stringList",
+      "default": [],
+      "prefill": []
+    },
+    "lookbackDays": {
+      "title": "Recent Update Window (Days)",
+      "type": "integer",
+      "description": "Filter studies whose ClinicalTrials.gov LastUpdatePostDate is within the last N days. Set to 0 to search all historical update dates.",
+      "editor": "number",
+      "default": 90,
+      "prefill": 90,
+      "minimum": 0,
+      "maximum": 3650
+    },
+    "sources": {
+      "title": "Intelligence Sources",
+      "type": "array",
+      "description": "Official public APIs to query. Supported values: clinicaltrials_gov and openfda_drugsfda.",
+      "editor": "stringList",
+      "default": [
+        "clinicaltrials_gov",
+        "openfda_drugsfda"
+      ],
+      "prefill": [
+        "clinicaltrials_gov",
+        "openfda_drugsfda"
+      ]
+    },
+    "enrichOpenFda": {
+      "title": "Cross-Check OpenFDA Drugs@FDA",
+      "type": "boolean",
+      "description": "When enabled, correlates trial drug/intervention names with official OpenFDA Drugs@FDA NDA/BLA approvals and review priority.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "maxPages": {
+      "title": "Max ClinicalTrials.gov API Pages",
+      "type": "integer",
+      "description": "Upper limit on paginated ClinicalTrials.gov v2 study search pages (1-5).",
+      "editor": "number",
+      "default": 2,
+      "minimum": 1,
+      "maximum": 5
+    },
+    "pageSize": {
+      "title": "Studies Per API Page",
+      "type": "integer",
+      "description": "Number of trials requested per ClinicalTrials.gov v2 API page (5-50).",
+      "editor": "number",
+      "default": 25,
+      "minimum": 5,
+      "maximum": 50
+    },
+    "maxFdaEnrichments": {
+      "title": "Max OpenFDA Drug Lookups",
+      "type": "integer",
+      "description": "Maximum number of unique drug/intervention terms to query against OpenFDA Drugs@FDA (0-20).",
+      "editor": "number",
+      "default": 8,
+      "prefill": 8,
+      "minimum": 0,
+      "maximum": 20
+    },
+    "maxOutputItems": {
+      "title": "Max Output Trials",
+      "type": "integer",
+      "description": "Maximum number of prioritized, scored clinical trials emitted to the dataset (1-200).",
+      "editor": "number",
+      "default": 25,
+      "prefill": 25,
+      "minimum": 1,
+      "maximum": 200
+    },
+    "openfdaApiKey": {
+      "title": "Optional OpenFDA API Key",
+      "type": "string",
+      "description": "Optional OpenFDA API key for higher request rate limits. Not required for normal usage.",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "maxBudgetCents": {
+      "title": "Optional Budget Cap (USD Cents)",
+      "type": "integer",
+      "description": "Optional soft budget cap in US cents (for example: 25 means $0.25). Leave at 0 to inherit Apify platform spending limits.",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0
+    }
+  },
+  "required": []
+}

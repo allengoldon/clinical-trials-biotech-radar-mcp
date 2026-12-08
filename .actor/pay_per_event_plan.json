@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "currency": "USD",
+  "pricingModel": "PAY_PER_EVENT",
+  "events": [
+    {
+      "eventName": "apify-actor-start",
+      "title": "Actor Run Start",
+      "description": "Charged once when a ClinicalTrials.gov v2 & OpenFDA Biotech Radar run initializes.",
+      "priceUsd": 0.005,
+      "priceMicroUsd": 5000
+    },
+    {
+      "eventName": "clinicaltrials-api-query",
+      "title": "ClinicalTrials.gov v2 API Query",
+      "description": "Charged per official ClinicalTrials.gov v2 study search page or targeted NCT lookup request.",
+      "priceUsd": 0.01,
+      "priceMicroUsd": 10000
+    },
+    {
+      "eventName": "openfda-drug-queried",
+      "title": "OpenFDA Drugs@FDA API Query",
+      "description": "Charged per official OpenFDA Drugs@FDA NDA/BLA regulatory cross-check query.",
+      "priceUsd": 0.008,
+      "priceMicroUsd": 8000
+    },
+    {
+      "eventName": "clinical-trial-scored",
+      "title": "Scored Clinical Trial Emitted",
+      "description": "Charged per deduplicated, milestone-parsed, and urgency/competition-scored trial emitted.",
+      "priceUsd": 0.002,
+      "priceMicroUsd": 2000
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "clinical-trials-biotech-radar-mcp",
+  "title": "ClinicalTrials.gov v2 & OpenFDA Biotech Intelligence Radar MCP",
+  "description": "Extract structured clinical trial pipelines, readout milestones, and FDA Drugs@FDA approval intelligence from ClinicalTrials.gov v2 and OpenFDA APIs with 0-100 commercial urgency & competitive density scoring, CLINICAL_TRIALS_BRIEF.md generation, and JSON-RPC 2.0 MCP Server support.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
