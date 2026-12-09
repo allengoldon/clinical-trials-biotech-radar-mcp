@@ -1,5 +1,7 @@
 # ClinicalTrials.gov v2 & OpenFDA Biotech Intelligence Radar MCP
 
+**Quick Try (Zero-Clone):** `uvx --from git+https://github.com/allengoldon/clinical-trials-biotech-radar-mcp clinical-trials-biotech-radar-mcp --mcp` *(run `--help` for CLI flags, or `pip install git+https://github.com/allengoldon/clinical-trials-biotech-radar-mcp`)*
+
 Production Apify Actor, standalone Python CLI, and **Model Context Protocol (MCP)** stdio server for biopharma competitive intelligence, clinical catalyst tracking, and regulatory cross-checking across **ClinicalTrials.gov API v2** and **OpenFDA Drugs@FDA**.
 
 Built for biotech equity analysts, pharma business development / licensing teams, competitive intelligence groups, and AI agents that need structured trial milestones, commercial urgency scoring, and FDA NDA/BLA linkage without brittle scraping, API keys, or personal investigator PII.
@@ -150,4 +152,5 @@ python3 -B -m unittest discover -s tests -p "test_*.py" -v
 - **Build Your Own Hardened MCP Servers:** [**MCP Server & AI Agent Guardrail Production Starter Kit (`$29` Starter / `$49` Pro)**](https://havsoul.gumroad.com/l/mcp-production-starter-kit) — 5 Python stdlib & TypeScript ESM `stdio` + Streamable HTTP templates with SSRF DNS-pinning, token-bucket rate limiting, prompt-injection quarantine, and micro-USD budget circuit breakers.
 - **Clip Web Tables & Technical Docs Offline:** [**Web Table & Docs Clipper Pro (`$19` Personal / `$49` Team)**](https://havsoul.gumroad.com/l/web-table-docs-clipper-pro) — 100% client-side Chrome extension (`connect-src 'none'`) exporting HTML tables (`colspan`/`rowspan`) & docs to GFM Markdown, deduplicated JSON, and Excel-safe UTF-8 CSV.
 - **Audit Websites for AI Search (GEO/SEO):** [**AI Search GEO/SEO Agency Delivery Kit (`$29` Solo / `$59` Agency)**](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit) + free browser [**DevPulse GEO Tools (`llms.txt`, 14 AI Bots `robots.txt` & JSON-LD)**](https://allengoldon.github.io/llms-txt-geo-tools/).
-- **Full Ecosystem Hub:** Explore all 11 MCP servers, 5 Gumroad packs, and 6 zero-upload browser tools at [github.com/allengoldon](https://github.com/allengoldon).
+- **Save 60%+ With the Flagship Bundle:** [**DevPulse All-Access Bundle (`$99` Solo / `$149` Agency Unlimited)**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle) *(Storefront rollout)* — 4 full B2B engineering kits + Unified Audit Runner + All-10 Live Apify MCP Enterprise Bridge.
+- **Full Ecosystem Hub:** Explore all 13 MCP servers, 9 Gumroad packs (7 live + 2 upcoming), and 7 zero-upload browser tools at [github.com/allengoldon](https://github.com/allengoldon).

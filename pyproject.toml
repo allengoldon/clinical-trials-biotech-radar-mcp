@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinical-trials-biotech-radar-mcp"
+version = "0.1.0"
+description = "ClinicalTrials.gov API v2 and OpenFDA Drugs@FDA biotech competitive intelligence CLI and JSON-RPC 2.0 MCP server."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "DevPulse Labs"}]
+keywords = ["mcp", "model-context-protocol", "clinicaltrials", "openfda", "biotech", "pharma", "apify"]
+dependencies = []
+
+[project.optional-dependencies]
+apify = ["apify>=2.0.0,<5.0.0"]
+
+[project.urls]
+Homepage = "https://github.com/allengoldon/clinical-trials-biotech-radar-mcp"
+Repository = "https://github.com/allengoldon/clinical-trials-biotech-radar-mcp"
+
+[project.scripts]
+clinical-trials-biotech-radar-mcp = "src.main:main"
+clinical-trials-biotech-radar-mcp-server = "src.mcp_server:run_mcp_stdio"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
