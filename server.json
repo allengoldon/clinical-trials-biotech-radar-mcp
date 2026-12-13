@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.allengoldon/clinical-trials-biotech-radar-mcp",
+  "title": "ClinicalTrials.gov v2 & OpenFDA Biotech Intelligence Radar MCP",
+  "description": "ClinicalTrials.gov API v2 and OpenFDA Drugs@FDA readout milestone and urgency radar MCP.",
+  "version": "0.1.1",
+  "websiteUrl": "https://apify.com/devpulse_labs/clinical-trials-biotech-radar-mcp",
+  "repository": {
+    "url": "https://github.com/allengoldon/clinical-trials-biotech-radar-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?actors=devpulse_labs/clinical-trials-biotech-radar-mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <APIFY_TOKEN> from apify.com",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {apify_token}",
+          "variables": {
+            "apify_token": {
+              "description": "Apify API token",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
