@@ -13,5 +13,14 @@
   "storages": {
     "dataset": "./dataset_schema.json"
   },
-  "dockerfile": "../Dockerfile"
+  "dockerfile": "../Dockerfile",
+  "seoTitle": "ClinicalTrials.gov & OpenFDA Biotech Intel MCP",
+  "seoDescription": "Zero-config biotech pipeline MCP querying official ClinicalTrials.gov v2 and OpenFDA Drugs@FDA APIs for readouts and urgency scoring. No API keys.",
+  "categories": [
+    "MCP_SERVER",
+    "AI",
+    "BUSINESS",
+    "AGENTS"
+  ],
+  "readme": "../README.md"
 }

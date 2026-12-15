@@ -1,10 +1,46 @@
 # ClinicalTrials.gov v2 & OpenFDA Biotech Intelligence Radar MCP
 
-**Quick Try (Zero-Clone):** `uvx --from git+https://github.com/allengoldon/clinical-trials-biotech-radar-mcp clinical-trials-biotech-radar-mcp --mcp` *(run `--help` for CLI flags, or `pip install git+https://github.com/allengoldon/clinical-trials-biotech-radar-mcp`)*
-
 Production Apify Actor, standalone Python CLI, and **Model Context Protocol (MCP)** stdio server for biopharma competitive intelligence, clinical catalyst tracking, and regulatory cross-checking across **ClinicalTrials.gov API v2** and **OpenFDA Drugs@FDA**.
 
+> **Run 24×7 Hosted or Upgrade Your Workflow:**
+> - **Run Hosted on Apify Store / Cloud MCP:** [Apify Store (`devpulse_labs/clinical-trials-biotech-radar-mcp`)](https://apify.com/devpulse_labs/clinical-trials-biotech-radar-mcp) · [One-Click Hosted MCP (`mcp.apify.com`)](https://mcp.apify.com/?actors=devpulse_labs/clinical-trials-biotech-radar-mcp) · [GitHub Source](https://github.com/allengoldon/clinical-trials-biotech-radar-mcp)
+> - **Build Your Own Hardened Biotech & Regulatory MCP Servers?** → [**MCP Production Starter Kit ($29 Solo / $49 Team)**](https://havsoul.gumroad.com/l/mcp-production-starter-kit)
+> - **Get All 10+ Engineering, GEO, DevSecOps & MCP Kits (Save 60%+):** → [**DevPulse All-Access Bundle ($99 Solo / $149 Team)**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle)
+> - **Enforce Automated GitHub CI/CD PR Blocking Gates:** → [**DevPulse AI-Ready PR Gate (GitHub Marketplace)**](https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate)
+
 Built for biotech equity analysts, pharma business development / licensing teams, competitive intelligence groups, and AI agents that need structured trial milestones, commercial urgency scoring, and FDA NDA/BLA linkage without brittle scraping, API keys, or personal investigator PII.
+
+---
+
+## Live Sample Output (Real Engine JSON + `CLINICAL_TRIALS_BRIEF.md`)
+
+Running `clinical-trials-biotech-radar-mcp` correlates ClinicalTrials.gov v2 milestone readouts with OpenFDA Drugs@FDA approvals and deterministic `0–100` urgency scores:
+
+```json
+{
+  "nct_id": "NCT05812345",
+  "brief_title": "Phase 3 Study of Pembrolizumab Combination in Stage IIIB/IV NSCLC",
+  "phases": ["PHASE3"],
+  "overall_status": "ACTIVE_NOT_RECRUITING",
+  "lead_sponsor_name": "Merck Sharp & Dohme LLC",
+  "lead_sponsor_class": "INDUSTRY",
+  "enrollment_count": 680,
+  "primary_completion_date": "2027-02-15",
+  "days_to_primary_completion": 62,
+  "milestone_stage": "IMMINENT_READOUT_90D",
+  "fda_approved_match": true,
+  "commercial_urgency_score": 92.5,
+  "competitive_density_score": 78.0,
+  "commercial_priority_tier": "P0_IMMINENT_CATALYST",
+  "trial_url": "https://clinicaltrials.gov/study/NCT05812345"
+}
+```
+
+Sample `CLINICAL_TRIALS_BRIEF.md` Catalyst Matrix:
+
+| # | Urgency | Competition | Tier | NCT ID | Phase(s) | Status | Lead Sponsor (Class) | Primary Readout (Days) | FDA Match |
+| ---: | ---: | ---: | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 92.5 | 78.0 | `P0_IMMINENT_CATALYST` | [NCT05812345](https://clinicaltrials.gov/study/NCT05812345) | PHASE3 | ACTIVE_NOT_RECRUITING | Merck Sharp & Dohme LLC (INDUSTRY) | 2027-02-15 (62d) | YES |
 
 ---
 
@@ -145,12 +181,9 @@ python3 -B -m unittest discover -s tests -p "test_*.py" -v
 
 ---
 
-## Hosted Cloud MCP & Companion DevPulse Labs Tools
+## Upgrade to Production Automation, White-Label Packs & 24×7 Hosted MCP
 
-- **Run Hosted on Apify Store:** [Apify Actor (`devpulse_labs/clinical-trials-biotech-radar-mcp`)](https://apify.com/devpulse_labs/clinical-trials-biotech-radar-mcp) — Pay-Per-Event pricing with a free tier.
-- **One-Click Hosted MCP Endpoint:** [`https://mcp.apify.com/?actors=devpulse_labs/clinical-trials-biotech-radar-mcp`](https://mcp.apify.com/?actors=devpulse_labs/clinical-trials-biotech-radar-mcp) *(connect Claude Desktop, Cursor, or Windsurf using your Apify API token via `@apify/actors-mcp-server`).*
-- **Build Your Own Hardened MCP Servers:** [**MCP Server & AI Agent Guardrail Production Starter Kit (`$29` Starter / `$49` Pro)**](https://havsoul.gumroad.com/l/mcp-production-starter-kit) — 5 Python stdlib & TypeScript ESM `stdio` + Streamable HTTP templates with SSRF DNS-pinning, token-bucket rate limiting, prompt-injection quarantine, and micro-USD budget circuit breakers.
-- **Clip Web Tables & Technical Docs Offline:** [**Web Table & Docs Clipper Pro (`$19` Personal / `$49` Team)**](https://havsoul.gumroad.com/l/web-table-docs-clipper-pro) — 100% client-side Chrome extension (`connect-src 'none'`) exporting HTML tables (`colspan`/`rowspan`) & docs to GFM Markdown, deduplicated JSON, and Excel-safe UTF-8 CSV.
-- **Audit Websites for AI Search (GEO/SEO):** [**AI Search GEO/SEO Agency Delivery Kit (`$29` Solo / `$59` Agency)**](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit) + free browser [**DevPulse GEO Tools (`llms.txt`, 14 AI Bots `robots.txt` & JSON-LD)**](https://allengoldon.github.io/llms-txt-geo-tools/).
-- **Save 60%+ With the Flagship Bundle:** [**DevPulse All-Access Bundle (`$99` Solo / `$149` Agency Unlimited)**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle) **(`LIVE!`)** — flagship B2B engineering kits + Unified Audit Runner + All-18 Live Apify MCP Enterprise Bridge.
-- **Full Ecosystem Hub:** Explore all 24 MCP servers (18 live on Apify), 13 live Gumroad packs, 16 zero-upload browser suites, 2 live Chrome Web Store extensions, and 1 GitHub Action at [github.com/allengoldon](https://github.com/allengoldon).
+- **Vertical Toolkit:** [**MCP Production Starter Kit ($29 Solo / $49 Team)**](https://havsoul.gumroad.com/l/mcp-production-starter-kit) — 5 Python stdlib & TypeScript MCP server templates (`stdio` + Streamable HTTP) with DNS-pinned SSRF defense, Zero-PII scrubbing, and PPE budget circuit breakers.
+- **Full 10-in-1 Engineering, FinOps, GEO & DevSecOps Suite (Save 60%+):** Unlock the [**DevPulse All-Access Bundle ($99 Solo / $149 Team)**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle).
+- **Automated GitHub CI/CD PR Blocking Gate:** Enforce OpenAPI diffs, security headers, `llms.txt`, and SSRF checks on every PR with [**DevPulse AI-Ready PR Gate (GitHub Marketplace)**](https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate).
+- **24×7 Hosted Cloud MCP & Apify Store:** Run zero-config scheduled jobs on [Apify Store (`devpulse_labs/clinical-trials-biotech-radar-mcp`)](https://apify.com/devpulse_labs/clinical-trials-biotech-radar-mcp) or wire Claude Desktop, Cursor, and Windsurf directly to [`https://mcp.apify.com/?actors=devpulse_labs/clinical-trials-biotech-radar-mcp`](https://mcp.apify.com/?actors=devpulse_labs/clinical-trials-biotech-radar-mcp) · [GitHub Source](https://github.com/allengoldon/clinical-trials-biotech-radar-mcp).
