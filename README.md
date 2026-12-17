@@ -1,5 +1,7 @@
 # ClinicalTrials.gov v2 & OpenFDA Biotech Intelligence Radar MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-allengoldon-clinical-trials-biotech-radar-mcp-b1a9f494/badge.svg)](https://www.tensorblock.co/mcp/servers/github-allengoldon-clinical-trials-biotech-radar-mcp-b1a9f494)
+
 Production Apify Actor, standalone Python CLI, and **Model Context Protocol (MCP)** stdio server for biopharma competitive intelligence, clinical catalyst tracking, and regulatory cross-checking across **ClinicalTrials.gov API v2** and **OpenFDA Drugs@FDA**.
 
 > **Run 24×7 Hosted or Upgrade Your Workflow:**
