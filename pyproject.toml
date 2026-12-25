@@ -1,15 +1,41 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "clinical-trials-biotech-radar-mcp"
 version = "0.1.0"
-description = "ClinicalTrials.gov API v2 and OpenFDA Drugs@FDA biotech competitive intelligence CLI and JSON-RPC 2.0 MCP server."
+description = "Zero-config ClinicalTrials.gov v2 & OpenFDA Drugs@FDA Biotech Intelligence Radar MCP with 0-100 commercial urgency & competitive density scoring and CLINICAL_TRIALS_BRIEF.md generation."
 readme = "README.md"
 requires-python = ">=3.9"
-authors = [{name = "DevPulse Labs"}]
-keywords = ["mcp", "model-context-protocol", "clinicaltrials", "openfda", "biotech", "pharma", "apify"]
+license = {text = "MIT"}
+authors = [
+  {name = "DevPulse Labs"}
+]
+keywords = [
+  "clinical-trials",
+  "clinicaltrials-gov",
+  "openfda",
+  "biotech",
+  "pharma",
+  "drug-pipeline",
+  "regulatory-intelligence",
+  "mcp",
+  "apify"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Healthcare Industry",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Medical Science Apps."
+]
 dependencies = []
 
 [project.optional-dependencies]
@@ -18,10 +44,11 @@ apify = ["apify>=2.0.0,<5.0.0"]
 [project.urls]
 Homepage = "https://github.com/allengoldon/clinical-trials-biotech-radar-mcp"
 Repository = "https://github.com/allengoldon/clinical-trials-biotech-radar-mcp"
+Issues = "https://github.com/allengoldon/clinical-trials-biotech-radar-mcp/issues"
+Catalog = "https://apify.com/devpulse_labs"
 
 [project.scripts]
 clinical-trials-biotech-radar-mcp = "src.main:main"
-clinical-trials-biotech-radar-mcp-server = "src.mcp_server:run_mcp_stdio"
 
 [tool.setuptools.packages.find]
 where = ["."]
